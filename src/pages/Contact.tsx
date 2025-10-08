@@ -5,32 +5,42 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
 import { useToast } from '@/hooks/use-toast';
-
-const locations = [
-  { city: 'Riyadh', country: 'Saudi Arabia', icon: '🇸🇦' },
-  { city: 'Madinah', country: 'Saudi Arabia', icon: '🇸🇦' },
-  { city: 'Cairo', country: 'Egypt', icon: '🇪🇬' },
-  { city: 'Doha', country: 'Qatar', icon: '🇶🇦' },
-];
-
+const locations = [{
+  city: 'Riyadh',
+  country: 'Saudi Arabia',
+  icon: '🇸🇦'
+}, {
+  city: 'Madinah',
+  country: 'Saudi Arabia',
+  icon: '🇸🇦'
+}, {
+  city: 'Cairo',
+  country: 'Egypt',
+  icon: '🇪🇬'
+}, {
+  city: 'Doha',
+  country: 'Qatar',
+  icon: '🇶🇦'
+}];
 export default function Contact() {
-  const { toast } = useToast();
+  const {
+    toast
+  } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     phone: '',
     company: '',
     service: '',
-    message: '',
+    message: ''
   });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     // Simulate form submission
     toast({
       title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you soon.",
+      description: "Thank you for contacting us. We'll get back to you soon."
     });
 
     // Reset form
@@ -40,19 +50,16 @@ export default function Contact() {
       phone: '',
       company: '',
       service: '',
-      message: '',
+      message: ''
     });
   };
-
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value,
+      [e.target.name]: e.target.value
     });
   };
-
-  return (
-    <main className="min-h-screen pt-20">
+  return <main className="min-h-screen pt-20">
       {/* Hero Section */}
       <section className="section-padding relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-[150px]" />
@@ -77,28 +84,13 @@ export default function Contact() {
                       <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
                         Name *
                       </label>
-                      <Input
-                        id="name"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        required
-                        className="bg-background/50"
-                      />
+                      <Input id="name" name="name" value={formData.name} onChange={handleChange} required className="bg-background/50" />
                     </div>
                     <div>
                       <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
                         Email *
                       </label>
-                      <Input
-                        id="email"
-                        name="email"
-                        type="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        required
-                        className="bg-background/50"
-                      />
+                      <Input id="email" name="email" type="email" value={formData.email} onChange={handleChange} required className="bg-background/50" />
                     </div>
                   </div>
 
@@ -107,26 +99,13 @@ export default function Contact() {
                       <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
                         Phone
                       </label>
-                      <Input
-                        id="phone"
-                        name="phone"
-                        type="tel"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        className="bg-background/50"
-                      />
+                      <Input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} className="bg-background/50" />
                     </div>
                     <div>
                       <label htmlFor="company" className="block text-sm font-medium text-foreground mb-2">
                         Company
                       </label>
-                      <Input
-                        id="company"
-                        name="company"
-                        value={formData.company}
-                        onChange={handleChange}
-                        className="bg-background/50"
-                      />
+                      <Input id="company" name="company" value={formData.company} onChange={handleChange} className="bg-background/50" />
                     </div>
                   </div>
 
@@ -134,13 +113,7 @@ export default function Contact() {
                     <label htmlFor="service" className="block text-sm font-medium text-foreground mb-2">
                       Service Interest
                     </label>
-                    <select
-                      id="service"
-                      name="service"
-                      value={formData.service}
-                      onChange={handleChange}
-                      className="w-full px-4 py-2 bg-background/50 border border-input rounded-lg text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
-                    >
+                    <select id="service" name="service" value={formData.service} onChange={handleChange} className="w-full px-4 py-2 bg-background/50 border border-input rounded-lg text-foreground focus:outline-none focus:ring-2 focus:ring-primary">
                       <option value="">Select a service</option>
                       <option value="enterprise-architecture">Enterprise Architecture</option>
                       <option value="data-management">Data Management & Governance</option>
@@ -155,15 +128,7 @@ export default function Contact() {
                     <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
                       Message *
                     </label>
-                    <Textarea
-                      id="message"
-                      name="message"
-                      value={formData.message}
-                      onChange={handleChange}
-                      required
-                      rows={6}
-                      className="bg-background/50"
-                    />
+                    <Textarea id="message" name="message" value={formData.message} onChange={handleChange} required rows={6} className="bg-background/50" />
                   </div>
 
                   <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-background font-semibold">
@@ -175,7 +140,9 @@ export default function Contact() {
             </Card>
 
             {/* Contact Information */}
-            <div className="space-y-6 animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <div className="space-y-6 animate-fade-in" style={{
+            animationDelay: '0.2s'
+          }}>
               {/* Locations */}
               <Card className="glass-card">
                 <CardContent className="p-8">
@@ -184,15 +151,13 @@ export default function Contact() {
                     Our Locations
                   </h3>
                   <div className="space-y-4">
-                    {locations.map((location) => (
-                      <div key={location.city} className="flex items-start space-x-3 p-4 rounded-lg bg-background/30 hover:bg-background/50 transition-colors">
+                    {locations.map(location => <div key={location.city} className="flex items-start space-x-3 p-4 rounded-lg bg-background/30 hover:bg-background/50 transition-colors">
                         <span className="text-2xl">{location.icon}</span>
                         <div>
                           <div className="text-lg font-semibold text-foreground">{location.city}</div>
                           <div className="text-muted-foreground">{location.country}</div>
                         </div>
-                      </div>
-                    ))}
+                      </div>)}
                   </div>
                 </CardContent>
               </Card>
@@ -206,23 +171,11 @@ export default function Contact() {
                   <div className="space-y-4">
                     <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
                       <Globe className="text-primary flex-shrink-0" size={20} />
-                      <a 
-                        href="https://dt-consult.org/" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-foreground hover:text-primary transition-colors"
-                      >
-                        dt-consult.org
-                      </a>
+                      <a href="https://dt-consult.org/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">dtconsult.Ai</a>
                     </div>
                     <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
                       <Mail className="text-primary flex-shrink-0" size={20} />
-                      <a 
-                        href="mailto:info@dt-consult.org"
-                        className="text-foreground hover:text-primary transition-colors"
-                      >
-                        info@dt-consult.org
-                      </a>
+                      <a href="mailto:info@dt-consult.org" className="text-foreground hover:text-primary transition-colors">aalkashif@dtc-sa.org</a>
                     </div>
                   </div>
                 </CardContent>
@@ -241,6 +194,5 @@ export default function Contact() {
           </div>
         </div>
       </section>
-    </main>
-  );
+    </main>;
 }
