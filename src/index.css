@@ -8,45 +8,55 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* DTC Brand Colors - Dark Theme */
+    /* DTC Brand Colors - Exact Brand Palette */
     --background: 64 83% 2%; /* Black #0A0b01 */
-    --foreground: 0 0% 100%; /* White */
+    --foreground: 0 0% 100%; /* White #ffffff */
 
-    --card: 0 2% 15%; /* Charcoal Grey #272626 with slight transparency */
+    --card: 0 1% 15%; /* Charcoal Grey #272626 */
     --card-foreground: 0 0% 100%;
 
-    --popover: 0 2% 15%;
+    --popover: 0 1% 15%;
     --popover-foreground: 0 0% 100%;
 
     /* Emerald Green as Primary */
     --primary: 170 72% 45%; /* Emerald Green #20c4a4 */
     --primary-foreground: 64 83% 2%;
+    --primary-glow: 170 72% 55%; /* Lighter emerald for glow */
 
     /* Deep Emerald as Secondary */
-    --secondary: 240 33% 38%; /* Deep Emerald #40407e */
+    --secondary: 240 33% 37%; /* Deep Emerald #40407e */
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 230 4% 43%; /* Grey #6a6c73 */
+    /* Grey as Muted */
+    --muted: 227 4% 43%; /* Grey #6a6c73 */
     --muted-foreground: 0 0% 70%;
 
     /* Bright Green Accent */
-    --accent: 100 96% 34%; /* Bright Green #29af04 */
+    --accent: 107 96% 35%; /* Bright Green #29af04 */
     --accent-foreground: 0 0% 100%;
+
+    /* Lime Green - Additional accent */
+    --accent-secondary: 97 45% 59%; /* Lime Green #8bc766 */
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 20%;
-    --input: 0 0% 20%;
+    --border: 0 1% 20%;
+    --input: 0 1% 20%;
     --ring: 170 72% 45%;
 
     --radius: 0.75rem;
 
-    /* Custom gradients */
-    --gradient-aurora: linear-gradient(135deg, hsl(170 72% 45% / 0.2) 0%, hsl(240 33% 38% / 0.2) 50%, hsl(170 72% 45% / 0.2) 100%);
-    --gradient-card: linear-gradient(135deg, hsl(0 2% 15%) 0%, hsl(0 0% 10%) 100%);
-    --glow-emerald: 0 0 40px hsl(170 72% 45% / 0.4);
-    --glow-green: 0 0 30px hsl(100 96% 34% / 0.3);
+    /* Custom gradients - Brand identity */
+    --gradient-aurora: linear-gradient(135deg, hsl(170 72% 45% / 0.3) 0%, hsl(240 33% 37% / 0.2) 50%, hsl(107 96% 35% / 0.2) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(64 83% 2%) 0%, hsl(0 1% 15%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 1% 15% / 0.8) 0%, hsl(0 1% 10% / 0.6) 100%);
+    --gradient-emerald: linear-gradient(135deg, hsl(170 72% 45%) 0%, hsl(107 96% 35%) 100%);
+    
+    /* Glow effects */
+    --glow-emerald: 0 0 40px hsl(170 72% 45% / 0.5), 0 0 80px hsl(170 72% 45% / 0.3);
+    --glow-green: 0 0 30px hsl(107 96% 35% / 0.4), 0 0 60px hsl(107 96% 35% / 0.2);
+    --glow-lime: 0 0 25px hsl(97 45% 59% / 0.4);
     
     /* Animation timings */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -71,7 +81,8 @@ All colors MUST be HSL.
 
 @layer components {
   .glass-card {
-    @apply bg-card/50 backdrop-blur-lg border border-white/10 rounded-xl;
+    background: var(--gradient-card);
+    @apply backdrop-blur-lg border border-white/10 rounded-xl;
   }
 
   .glow-emerald {
@@ -82,15 +93,31 @@ All colors MUST be HSL.
     box-shadow: var(--glow-green);
   }
 
+  .glow-lime {
+    box-shadow: var(--glow-lime);
+  }
+
   .gradient-aurora {
     background: var(--gradient-aurora);
+  }
+
+  .gradient-emerald {
+    background: var(--gradient-emerald);
   }
 
   .hover-lift {
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl;
   }
 
+  .hover-glow {
+    @apply transition-all duration-500 hover:glow-emerald;
+  }
+
   .section-padding {
     @apply py-20 md:py-32 px-6 md:px-12;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
   }
 }

@@ -13,6 +13,10 @@ import Partners from "./pages/Partners";
 import Customers from "./pages/Customers";
 import Contact from "./pages/Contact";
 import EnterpriseArchitecture from "./pages/services/EnterpriseArchitecture";
+import DataManagement from "./pages/services/DataManagement";
+import ERPSolutions from "./pages/services/ERPSolutions";
+import BusinessProcessMining from "./pages/services/BusinessProcessMining";
+import CloudMigration from "./pages/services/CloudMigration";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,10 +34,10 @@ const App = () => (
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/services/enterprise-architecture" element={<EnterpriseArchitecture />} />
-            <Route path="/services/data-management" element={<Services />} />
-            <Route path="/services/erp-solutions" element={<Services />} />
-            <Route path="/services/business-process-mining" element={<Services />} />
-            <Route path="/services/cloud-migration" element={<Services />} />
+            <Route path="/services/data-management" element={<DataManagement />} />
+            <Route path="/services/erp-solutions" element={<ERPSolutions />} />
+            <Route path="/services/business-process-mining" element={<BusinessProcessMining />} />
+            <Route path="/services/cloud-migration" element={<CloudMigration />} />
             <Route path="/approach" element={<Approach />} />
             <Route path="/partners" element={<Partners />} />
             <Route path="/customers" element={<Customers />} />
