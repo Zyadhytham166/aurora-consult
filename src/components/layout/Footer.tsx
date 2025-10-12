@@ -65,7 +65,7 @@ export default function Footer() {
             </p>
             <div className="flex items-center space-x-2 text-sm text-muted-foreground">
               <Globe size={16} />
-              <a href="https://dt-consult.org/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">dtconsult.ai
+              <a href="https://dtconsult.ai/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">dtconsult.ai
             </a>
             </div>
           </div>
