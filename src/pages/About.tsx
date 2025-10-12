@@ -1,6 +1,6 @@
 import { Award, Globe, Users, Target, Shield, Lightbulb } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
-import officeImage from '@/assets/office-riyadh.jpg';
+import riyadhImage from '@/assets/riyadh-skyline.jpg';
 
 const expertise = [
   { icon: Target, title: 'Digital Transformation', color: 'text-primary' },
@@ -51,8 +51,8 @@ export default function About() {
             <div className="animate-fade-in">
               <div className="relative rounded-2xl overflow-hidden">
                 <img 
-                  src={officeImage} 
-                  alt="DTC Office in Riyadh" 
+                  src={riyadhImage} 
+                  alt="DTConsult in Riyadh - Saudi Vision 2030" 
                   className="w-full h-auto"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
