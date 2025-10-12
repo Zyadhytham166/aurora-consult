@@ -68,12 +68,12 @@ export default function DataManagement() {
         </div>
       </section>
 
-      {/* Four Service Pillars */}
+      {/* Service Pillars */}
       <section className="section-padding bg-card/20">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Four Service <span className="text-primary">Pillars</span>
+              Our Service <span className="text-primary">Pillars</span>
             </h2>
             <p className="text-xl text-muted-foreground">
               Comprehensive approach to data management excellence

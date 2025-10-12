@@ -58,7 +58,7 @@ export default function Approach() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Six Key <span className="text-primary">Methodologies</span>
+              Our Key <span className="text-primary">Methodologies</span>
             </h2>
             <p className="text-xl text-muted-foreground">
               Internationally recognized frameworks driving transformation success
