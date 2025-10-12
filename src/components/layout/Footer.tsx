@@ -56,7 +56,7 @@ export default function Footer() {
                 <span className="text-background font-bold text-xl">D</span>
               </div>
               <div>
-                <div className="text-lg font-bold text-foreground">DTC</div>
+                <div className="text-lg font-bold text-foreground">DTConsult</div>
                 <div className="text-xs text-muted-foreground">Digital Transformation</div>
               </div>
             </div>
