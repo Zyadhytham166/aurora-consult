@@ -36,7 +36,7 @@ export default function Footer() {
                 <span className="text-background font-bold text-xl">D</span>
               </div>
               <div>
-                <div className="text-lg font-bold text-foreground">DTC</div>
+                <div className="text-lg font-bold text-foreground">DTConsult</div>
                 <div className="text-xs text-muted-foreground">Digital Transformation</div>
               </div>
             </div>
@@ -99,7 +99,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} DTC. All rights reserved.
+            © {new Date().getFullYear()} DTConsult. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground">
             Aligned with <span className="text-primary font-semibold">Saudi Vision 2030</span>
