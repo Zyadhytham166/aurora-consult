@@ -44,7 +44,7 @@ export default function Hero() {
         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 animate-fade-in-up leading-tight">
           Unlocking Business Potential <br />
           Through{' '}
-          <span className="text-primary glow-emerald">Digital Transformation</span>
+          <span className="text-primary">Digital Transformation</span>
         </h1>
 
         {/* Subheadline */}

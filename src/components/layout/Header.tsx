@@ -51,7 +51,7 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-1">
-            {navigation.map(item => <Link key={item.name} to={item.href} className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${location.pathname === item.href ? 'text-primary bg-primary/10' : 'text-foreground/80 hover:text-primary hover:bg-white/5'}`}>
+            {navigation.map(item => <Link key={item.name} to={item.href} onClick={() => window.scrollTo(0, 0)} className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${location.pathname === item.href ? 'text-primary bg-primary/10' : 'text-foreground/80 hover:text-primary hover:bg-white/5'}`}>
                 {item.name}
               </Link>)}
           </div>
@@ -71,7 +71,7 @@ export default function Header() {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && <div className="lg:hidden py-4 space-y-2 border-t border-white/10 animate-fade-in">
-            {navigation.map(item => <Link key={item.name} to={item.href} onClick={() => setIsMobileMenuOpen(false)} className={`block px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 ${location.pathname === item.href ? 'text-primary bg-primary/10' : 'text-foreground/80 hover:text-primary hover:bg-white/5'}`}>
+            {navigation.map(item => <Link key={item.name} to={item.href} onClick={() => { setIsMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`block px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 ${location.pathname === item.href ? 'text-primary bg-primary/10' : 'text-foreground/80 hover:text-primary hover:bg-white/5'}`}>
                 {item.name}
               </Link>)}
             <div className="pt-2">
