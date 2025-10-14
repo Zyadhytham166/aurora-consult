@@ -190,7 +190,7 @@ export default function Contact() {
                   <div className="space-y-4">
                     <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
                       <Globe className="text-primary flex-shrink-0" size={20} />
-                      <a href="https://dt-consult.org/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">dtconsult.Ai</a>
+                      <a href="https://dtconsult.ai/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-primary transition-colors">dtconsult.ai</a>
                     </div>
                     <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
                       <Mail className="text-primary flex-shrink-0" size={20} />
