@@ -57,7 +57,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-lg font-bold text-foreground">DTConsult</div>
-                <div className="text-xs text-muted-foreground">Digital Transformation</div>
+                <div className="text-xs text-muted-foreground">Digital Transformation Content</div>
               </div>
             </div>
             <p className="text-sm text-muted-foreground mb-6">
