@@ -5,11 +5,11 @@ import WhyChoose from '@/components/sections/WhyChoose';
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <>
       <Hero />
       <ServicesOverview />
       <Stats />
       <WhyChoose />
-    </main>
+    </>
   );
 }

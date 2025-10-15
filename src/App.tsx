@@ -31,22 +31,24 @@ const App = () => (
         <ScrollToTop />
         <div className="flex flex-col min-h-screen w-full">
           <Header />
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/services" element={<Services />} />
-            <Route path="/services/enterprise-architecture" element={<EnterpriseArchitecture />} />
-            <Route path="/services/data-management" element={<DataManagement />} />
-            <Route path="/services/erp-solutions" element={<ERPSolutions />} />
-            <Route path="/services/business-process-mining" element={<BusinessProcessMining />} />
-            <Route path="/services/cloud-migration" element={<CloudMigration />} />
-            <Route path="/approach" element={<Approach />} />
-            <Route path="/partners" element={<Partners />} />
-            <Route path="/customers" element={<Customers />} />
-            <Route path="/contact" element={<Contact />} />
-            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-            <Route path="*" element={<NotFound />} />
-          </Routes>
+          <main>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/services" element={<Services />} />
+              <Route path="/services/enterprise-architecture" element={<EnterpriseArchitecture />} />
+              <Route path="/services/data-management" element={<DataManagement />} />
+              <Route path="/services/erp-solutions" element={<ERPSolutions />} />
+              <Route path="/services/business-process-mining" element={<BusinessProcessMining />} />
+              <Route path="/services/cloud-migration" element={<CloudMigration />} />
+              <Route path="/approach" element={<Approach />} />
+              <Route path="/partners" element={<Partners />} />
+              <Route path="/customers" element={<Customers />} />
+              <Route path="/contact" element={<Contact />} />
+              {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </main>
           <Footer />
         </div>
       </BrowserRouter>
