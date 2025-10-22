@@ -1,40 +1,32 @@
 import { Building2, Landmark, Factory, Users } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
-
-const sectors = [
-  {
-    icon: Landmark,
-    title: 'Government Entities',
-    description: 'Ministries and public institutions',
-    projects: '50+',
-    color: 'text-primary',
-  },
-  {
-    icon: Building2,
-    title: 'Large Enterprises',
-    description: 'Telecommunications, Healthcare, Energy',
-    projects: '30+',
-    color: 'text-accent',
-  },
-  {
-    icon: Factory,
-    title: 'Private Sector',
-    description: 'Medium to large businesses',
-    projects: '40+',
-    color: 'text-primary',
-  },
-  {
-    icon: Users,
-    title: 'Consultancy Partners',
-    description: 'Strategic collaborations',
-    projects: '20+',
-    color: 'text-accent',
-  },
-];
-
+const sectors = [{
+  icon: Landmark,
+  title: 'Government Entities',
+  description: 'Ministries and public institutions',
+  projects: '50+',
+  color: 'text-primary'
+}, {
+  icon: Building2,
+  title: 'Large Enterprises',
+  description: 'Telecommunications, Healthcare, Energy',
+  projects: '30+',
+  color: 'text-accent'
+}, {
+  icon: Factory,
+  title: 'Private Sector',
+  description: 'Medium to large businesses',
+  projects: '40+',
+  color: 'text-primary'
+}, {
+  icon: Users,
+  title: 'Consultancy Partners',
+  description: 'Strategic collaborations',
+  projects: '20+',
+  color: 'text-accent'
+}];
 export default function Customers() {
-  return (
-    <main className="min-h-screen pt-20">
+  return <main className="min-h-screen pt-20">
       {/* Hero Section */}
       <section className="section-padding relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-[150px]" />
@@ -56,7 +48,7 @@ export default function Customers() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Sectors We <span className="text-primary">Serve</span>
+              Sectors We <span className="text-primary">Have Served</span>
             </h2>
             <p className="text-xl text-muted-foreground">
               Diverse portfolio spanning government and enterprise sectors
@@ -65,13 +57,10 @@ export default function Customers() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {sectors.map((sector, index) => {
-              const Icon = sector.icon;
-              return (
-                <Card
-                  key={sector.title}
-                  className="glass-card hover-lift group text-center animate-fade-in"
-                  style={{ animationDelay: `${index * 0.1}s` }}
-                >
+            const Icon = sector.icon;
+            return <Card key={sector.title} className="glass-card hover-lift group text-center animate-fade-in" style={{
+              animationDelay: `${index * 0.1}s`
+            }}>
                   <CardContent className="p-8">
                     <div className={`inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-card mb-6 ${sector.color} group-hover:glow-emerald transition-all duration-300`}>
                       <Icon size={40} />
@@ -89,9 +78,8 @@ export default function Customers() {
                       {sector.description}
                     </p>
                   </CardContent>
-                </Card>
-              );
-            })}
+                </Card>;
+          })}
           </div>
         </div>
       </section>
@@ -159,15 +147,12 @@ export default function Customers() {
               Operating across the GCC region with offices in:
             </p>
             <div className="flex flex-wrap justify-center gap-6">
-              {['Riyadh 🇸🇦', 'Madinah 🇸🇦', 'Cairo 🇪🇬', 'Doha 🇶🇦'].map((location) => (
-                <div key={location} className="px-6 py-3 bg-background/30 rounded-full text-lg font-medium text-foreground">
+              {['Riyadh 🇸🇦', 'Madinah 🇸🇦', 'Cairo 🇪🇬', 'Doha 🇶🇦'].map(location => <div key={location} className="px-6 py-3 bg-background/30 rounded-full text-lg font-medium text-foreground">
                   {location}
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
         </div>
       </section>
-    </main>
-  );
+    </main>;
 }
