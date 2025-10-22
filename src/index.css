@@ -18,10 +18,10 @@ All colors MUST be HSL.
     --popover: 0 1% 15%;
     --popover-foreground: 0 0% 100%;
 
-    /* Deep Emerald as Primary */
-    --primary: 161 96% 22%; /* Deep Emerald #026c4a */
+    /* Bright Emerald as Primary */
+    --primary: 161 85% 40%; /* Bright Emerald - lighter version of #026c4a */
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 161 96% 32%; /* Lighter emerald for glow */
+    --primary-glow: 161 85% 50%; /* Lighter emerald for glow */
 
     /* Deep Teal as Secondary */
     --secondary: 161 96% 22%; /* Deep Teal #026c4a */
@@ -43,18 +43,18 @@ All colors MUST be HSL.
 
     --border: 0 1% 20%;
     --input: 0 1% 20%;
-    --ring: 161 96% 22%;
+    --ring: 161 85% 40%;
 
     --radius: 0.75rem;
 
     /* Custom gradients - Brand identity */
-    --gradient-aurora: linear-gradient(135deg, hsl(161 96% 22% / 0.3) 0%, hsl(161 96% 22% / 0.2) 50%, hsl(107 96% 35% / 0.2) 100%);
+    --gradient-aurora: linear-gradient(135deg, hsl(161 85% 40% / 0.3) 0%, hsl(161 96% 22% / 0.2) 50%, hsl(107 96% 35% / 0.2) 100%);
     --gradient-hero: linear-gradient(180deg, hsl(64 83% 2%) 0%, hsl(0 1% 15%) 100%);
     --gradient-card: linear-gradient(135deg, hsl(0 1% 15% / 0.8) 0%, hsl(0 1% 10% / 0.6) 100%);
-    --gradient-emerald: linear-gradient(135deg, hsl(161 96% 22%) 0%, hsl(107 96% 35%) 100%);
+    --gradient-emerald: linear-gradient(135deg, hsl(161 85% 40%) 0%, hsl(107 96% 35%) 100%);
     
     /* Glow effects - Enhanced */
-    --glow-emerald: 0 0 60px hsl(161 96% 22% / 0.8), 0 0 120px hsl(161 96% 22% / 0.5), 0 0 180px hsl(161 96% 22% / 0.3);
+    --glow-emerald: 0 0 60px hsl(161 85% 40% / 0.8), 0 0 120px hsl(161 85% 40% / 0.5), 0 0 180px hsl(161 85% 40% / 0.3);
     --glow-green: 0 0 50px hsl(107 96% 35% / 0.6), 0 0 100px hsl(107 96% 35% / 0.4);
     --glow-lime: 0 0 40px hsl(97 45% 59% / 0.6);
     
