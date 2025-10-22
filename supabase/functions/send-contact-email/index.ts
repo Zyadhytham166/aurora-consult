@@ -36,7 +36,7 @@ const handler = async (req: Request): Promise<Response> => {
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "DTConsult Contact <noreply@dtconsult.ai>",
+        from: "DTConsult Contact <noreply@dtc-sa.org>",
         to: ["aalkashif@dtc-sa.org"],
         reply_to: email,
         subject: `New Contact Form Submission from ${name}`,
