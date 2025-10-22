@@ -23,8 +23,8 @@ All colors MUST be HSL.
     --primary-foreground: 64 83% 2%;
     --primary-glow: 170 72% 55%; /* Lighter emerald for glow */
 
-    /* Deep Emerald as Secondary */
-    --secondary: 240 33% 37%; /* Deep Emerald #40407e */
+    /* Deep Teal as Secondary */
+    --secondary: 161 96% 22%; /* Deep Teal #026c4a */
     --secondary-foreground: 0 0% 100%;
 
     /* Grey as Muted */
@@ -48,7 +48,7 @@ All colors MUST be HSL.
     --radius: 0.75rem;
 
     /* Custom gradients - Brand identity */
-    --gradient-aurora: linear-gradient(135deg, hsl(170 72% 45% / 0.3) 0%, hsl(240 33% 37% / 0.2) 50%, hsl(107 96% 35% / 0.2) 100%);
+    --gradient-aurora: linear-gradient(135deg, hsl(170 72% 45% / 0.3) 0%, hsl(161 96% 22% / 0.2) 50%, hsl(107 96% 35% / 0.2) 100%);
     --gradient-hero: linear-gradient(180deg, hsl(64 83% 2%) 0%, hsl(0 1% 15%) 100%);
     --gradient-card: linear-gradient(135deg, hsl(0 1% 15% / 0.8) 0%, hsl(0 1% 10% / 0.6) 100%);
     --gradient-emerald: linear-gradient(135deg, hsl(170 72% 45%) 0%, hsl(107 96% 35%) 100%);
