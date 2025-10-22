@@ -53,10 +53,10 @@ All colors MUST be HSL.
     --gradient-card: linear-gradient(135deg, hsl(0 1% 15% / 0.8) 0%, hsl(0 1% 10% / 0.6) 100%);
     --gradient-emerald: linear-gradient(135deg, hsl(161 96% 22%) 0%, hsl(107 96% 35%) 100%);
     
-    /* Glow effects */
-    --glow-emerald: 0 0 40px hsl(161 96% 22% / 0.5), 0 0 80px hsl(161 96% 22% / 0.3);
-    --glow-green: 0 0 30px hsl(107 96% 35% / 0.4), 0 0 60px hsl(107 96% 35% / 0.2);
-    --glow-lime: 0 0 25px hsl(97 45% 59% / 0.4);
+    /* Glow effects - Enhanced */
+    --glow-emerald: 0 0 60px hsl(161 96% 22% / 0.8), 0 0 120px hsl(161 96% 22% / 0.5), 0 0 180px hsl(161 96% 22% / 0.3);
+    --glow-green: 0 0 50px hsl(107 96% 35% / 0.6), 0 0 100px hsl(107 96% 35% / 0.4);
+    --glow-lime: 0 0 40px hsl(97 45% 59% / 0.6);
     
     /* Animation timings */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
