@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import dtcLogo from '@/assets/dtc-logo.png';
 const navigation = [{
   name: 'Home',
   href: '/'
@@ -40,9 +41,11 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 group">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center group-hover:glow-emerald transition-all duration-300">
-              <span className="text-background font-bold text-xl">D</span>
-            </div>
+            <img 
+              src={dtcLogo} 
+              alt="DTConsult Logo" 
+              className="h-10 w-auto transition-all duration-300 group-hover:drop-shadow-[0_0_15px_rgba(2,108,74,0.6)]"
+            />
             <div className="hidden md:block">
               <div className="text-xl font-bold text-foreground">DTConsult</div>
               <div className="text-xs text-muted-foreground">Digital Transformation Content</div>
