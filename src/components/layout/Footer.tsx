@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Mail, Globe } from 'lucide-react';
+import dtcLogo from '@/assets/dtc-logo.png';
 const services = [{
   name: 'Enterprise Architecture',
   href: '/services/enterprise-architecture'
@@ -52,9 +53,11 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center glow-emerald">
-                <span className="text-background font-bold text-xl">D</span>
-              </div>
+              <img 
+                src={dtcLogo} 
+                alt="DTConsult Logo" 
+                className="h-10 w-auto drop-shadow-[0_0_15px_rgba(2,108,74,0.4)]"
+              />
               <div>
                 <div className="text-lg font-bold text-foreground">DTConsult</div>
                 <div className="text-xs text-muted-foreground">Digital Transformation Content</div>
