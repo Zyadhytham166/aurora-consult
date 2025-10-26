@@ -194,7 +194,11 @@ export default function Contact() {
                     </div>
                     <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
                       <Mail className="text-primary flex-shrink-0" size={20} />
-                      <a href="mailto:info@dt-consult.org" className="text-foreground hover:text-primary transition-colors">aalkashif@dtc-sa.org</a>
+                      <a href="mailto:aalkashif@dtc-sa.org" className="text-foreground hover:text-primary transition-colors">aalkashif@dtc-sa.org</a>
+                    </div>
+                    <div className="flex items-center space-x-3 p-4 rounded-lg bg-background/30">
+                      <Mail className="text-primary flex-shrink-0" size={20} />
+                      <a href="mailto:sherif.el-malt@dtc-sa.org" className="text-foreground hover:text-primary transition-colors">sherif.el-malt@dtc-sa.org</a>
                     </div>
                   </div>
                 </CardContent>
