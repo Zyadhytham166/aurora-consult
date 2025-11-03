@@ -59,8 +59,13 @@ export default function Header() {
               </Link>)}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden lg:block">
+          {/* CTA Buttons */}
+          <div className="hidden lg:flex items-center gap-3">
+            <Button asChild variant="secondary" className="font-semibold">
+              <a href="https://dtc-fluence.vercel.app/login" target="_blank" rel="noopener noreferrer">
+                Employee Portal
+              </a>
+            </Button>
             <Button asChild variant="default" className="bg-primary hover:bg-primary/90 text-background font-semibold">
               <Link to="/contact">Get Started</Link>
             </Button>
@@ -77,7 +82,12 @@ export default function Header() {
             {navigation.map(item => <Link key={item.name} to={item.href} onClick={() => { setIsMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`block px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 ${location.pathname === item.href ? 'text-primary bg-primary/10' : 'text-foreground/80 hover:text-primary hover:bg-white/5'}`}>
                 {item.name}
               </Link>)}
-            <div className="pt-2">
+            <div className="pt-2 space-y-2">
+              <Button asChild variant="secondary" className="w-full font-semibold">
+                <a href="https://dtc-fluence.vercel.app/login" target="_blank" rel="noopener noreferrer" onClick={() => setIsMobileMenuOpen(false)}>
+                  Employee Portal
+                </a>
+              </Button>
               <Button asChild variant="default" className="w-full bg-primary hover:bg-primary/90 text-background font-semibold">
                 <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>Get Started</Link>
               </Button>
