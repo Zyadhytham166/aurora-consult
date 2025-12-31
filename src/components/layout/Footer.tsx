@@ -30,10 +30,6 @@ const company = [{
   name: 'Customers',
   href: '/customers'
 }, {
-  name: 'Employee Portal',
-  href: 'https://dtc-fluence.vercel.app/login',
-  external: true
-}, {
   name: 'Contact',
   href: '/contact'
 }];
@@ -94,15 +90,9 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-foreground mb-6 uppercase tracking-wider">Company</h3>
             <ul className="space-y-3">
               {company.map(item => <li key={item.name}>
-                  {item.external ? (
-                    <a href={item.href} target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                      {item.name}
-                    </a>
-                  ) : (
-                    <Link to={item.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                      {item.name}
-                    </Link>
-                  )}
+                  <Link to={item.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    {item.name}
+                  </Link>
                 </li>)}
             </ul>
           </div>
